@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#c0586b" />
+  <title>Happy Mother's Day 💐</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== PETAL CANVAS ===== -->
+  <canvas id="petalCanvas"></canvas>
+
+  <!-- ===================================================
+       HERO  —  photos: 1 (solo portrait), 2 (family seated), 5 (family waving)
+       ================================================= -->
+  <section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg-photos">
+      <!-- photo1: portrait, face at ~20% from top -->
+      <img src="assets/images/photo1.jpeg" class="hero-bg-img active" style="object-position: center 18%;" alt="" />
+      <!-- photo2: landscape, faces at center -->
+      <img src="assets/images/photo2.jpeg" class="hero-bg-img" style="object-position: center 35%;" alt="" />
+      <!-- photo5: landscape, faces at center -->
+      <img src="assets/images/photo5.jpeg" class="hero-bg-img" style="object-position: center 40%;" alt="" />
+    </div>
+    <div class="hero-content">
+      <p class="hero-pre animate-fadein" style="animation-delay:0.3s">With all the love in the world</p>
+      <h1 class="hero-title animate-fadein" style="animation-delay:0.7s">
+        Happy<br /><span class="cursive">Mother's Day</span>
+      </h1>
+      <p class="hero-sub animate-fadein" style="animation-delay:1.2s">
+        A tribute to the most wonderful woman in the world
+      </p>
+      <div class="hero-divider animate-fadein" style="animation-delay:1.6s">
+        <span>❀</span><span>❀</span><span>❀</span>
+      </div>
+      <a href="#love-letter" class="scroll-btn animate-fadein" style="animation-delay:2s">
+        <span>Scroll to explore</span>
+        <div class="scroll-arrow"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== LOVE LETTER ===== -->
+  <section id="love-letter" class="section">
+    <div class="container">
+      <div class="section-badge reveal">For You, Mom</div>
+      <h2 class="section-title reveal">A Letter From the Heart</h2>
+      <div class="divider-rose reveal">🌹</div>
+      <div class="letter-card reveal">
+        <p class="letter-text">Dear Mom,</p>
+        <p class="letter-text">
+          There are no words grand enough to capture everything you are to me. You are the warmth of the morning sun, the comfort of a gentle breeze, and the steady heartbeat that has guided me through every moment of my life.
+        </p>
+        <p class="letter-text">
+          You gave me roots to stand firm and wings to soar high. You held my hand when I was scared, celebrated with me when I succeeded, and never let me forget how loved I am — not for what I do, but simply for who I am.
+        </p>
+        <p class="letter-text">
+          Thank you for every sacrifice, every smile, every late night and early morning. Thank you for being you — my greatest teacher, my closest friend, my forever home.
+        </p>
+        <p class="letter-signature">With endless love ❤️</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       GALLERY  —  photos: 3 (dancing), 4 (couple portrait),
+                           6 (home couple), 7 (garland group)
+       ================================================= -->
+  <section id="gallery" class="section section-warm">
+    <div class="container">
+      <div class="section-badge reveal">Our Memories</div>
+      <h2 class="section-title reveal">Moments That Matter</h2>
+      <div class="divider-rose reveal">🌸</div>
+      <p class="section-sub reveal">Click any photo to view it in full</p>
+
+      <div class="masonry-grid reveal">
+
+        <!-- photo3: portrait, dancing — tall, face at ~25% -->
+        <div class="masonry-item" data-index="0">
+          <img src="assets/images/photo3.jpeg" alt="Dancing together" loading="lazy" />
+        </div>
+
+        <!-- photo4: portrait couple — tall, face at ~18% -->
+        <div class="masonry-item" data-index="1">
+          <img src="assets/images/photo4.jpeg" alt="Together" loading="lazy" />
+        </div>
+
+        <!-- photo6: portrait home — tall, face at ~22% -->
+        <div class="masonry-item" data-index="2">
+          <img src="assets/images/photo6.jpeg" alt="At home" loading="lazy" />
+        </div>
+
+        <!-- photo7: wide landscape — garland celebration -->
+        <div class="masonry-item" data-index="3">
+          <img src="assets/images/photo7.jpeg" alt="Celebration" loading="lazy" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       TIMELINE  —  photos: 8 (selfie trio), 9 (night trip)
+       ================================================= -->
+  <section id="timeline" class="section">
+    <div class="container">
+      <div class="section-badge reveal">Through the Years</div>
+      <h2 class="section-title reveal">Our Beautiful Moments</h2>
+      <div class="divider-rose reveal">🌺</div>
+
+      <div class="timeline">
+
+        <!-- photo8: portrait selfie — faces at top ~15% -->
+        <div class="timeline-item reveal">
+          <div class="timeline-photo">
+            <img src="assets/images/photo8.jpeg" alt="Selfie together"
+                 style="object-position: center 12%;" />
+          </div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Your Laughter</h3>
+            <p>Your laughter is my favourite sound in the world. It fills every room with warmth and every heart with happiness.</p>
+          </div>
+        </div>
+
+        <!-- photo9: landscape night selfie — faces at top ~25% -->
+        <div class="timeline-item reveal reverse">
+          <div class="timeline-photo">
+            <img src="assets/images/photo9.jpeg" alt="Night out together"
+                 style="object-position: center 28%;" />
+          </div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Adventures Together</h3>
+            <p>Every trip, every late night and every adventure means the world when I am with you. These are the memories I will treasure forever.</p>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE BANNER ===== -->
+  <section id="quote-banner">
+    <div class="container">
+      <blockquote class="big-quote reveal">
+        "A mother's love is the fuel that enables a normal human being to do the impossible."
+        <cite>— Marion C. Garretty</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       CLOSING SPOTLIGHT  —  photo10 (cafe), photo11 (home celebration), photo12 (mandir)
+       ================================================= -->
+  <section id="spotlight" class="section section-warm">
+    <div class="container">
+      <div class="section-badge reveal">More Precious Moments</div>
+      <h2 class="section-title reveal">Every Memory, Cherished Forever</h2>
+      <div class="divider-rose reveal">💐</div>
+
+      <!-- Top: featured wide photo + text -->
+      <div class="spotlight-wrap reveal">
+        <div class="spotlight-photo">
+          <!-- photo11: landscape group at decorated house, faces at ~35% -->
+          <img src="assets/images/photo11.jpeg" alt="Family together"
+               style="object-position: center 32%;" />
+        </div>
+        <div class="spotlight-text">
+          <h3>Together Is Our Favourite Place</h3>
+          <p>
+            Every gathering, every celebration, every ordinary Tuesday — everything becomes a memory
+            worth keeping when this family is together. You are the reason we always come home.
+          </p>
+          <p>
+            Thank you for every moment you held us close and made us feel that home is not a place,
+            it is wherever you are.
+          </p>
+          <p class="spotlight-sig">With all our love ❤️</p>
+        </div>
+      </div>
+
+      <!-- Bottom: two smaller photos side by side -->
+      <div class="spotlight-duo reveal">
+        <div class="spotlight-duo-item">
+          <!-- photo12: couple at mandir, faces at ~30% -->
+          <img src="assets/images/photo12.jpeg" alt="Prayers together"
+               style="object-position: center 28%;" />
+          <div class="spotlight-duo-caption">A Moment of Devotion</div>
+        </div>
+        <div class="spotlight-duo-item">
+          <!-- photo10: portrait cafe, faces at ~22% -->
+          <img src="assets/images/photo10.jpeg" alt="Mom and son at cafe"
+               style="object-position: center 22%;" />
+          <div class="spotlight-duo-caption">My Day ❤️</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-petals">
+      <span>🌸</span><span>🌹</span><span>💐</span><span>🌺</span><span>🌷</span>
+    </div>
+    <div class="footer-content">
+      <h2 class="footer-title">Happy Mother's Day</h2>
+      <p class="footer-sub">Made with love, for the most special person in the world.</p>
+      <p class="footer-heart">❤️</p>
+      <p class="footer-caption">With love, always and forever</p>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div id="lightbox" class="lightbox">
+    <button class="lb-close" id="lbClose">✕</button>
+    <button class="lb-nav lb-prev" id="lbPrev">&#8592;</button>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <button class="lb-nav lb-next" id="lbNext">&#8594;</button>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
